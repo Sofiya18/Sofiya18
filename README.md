@@ -11,9 +11,11 @@ Software quality engineering and test automation experience combined with formal
 
 ## Selected engineering work
 
-<p align="center"><a href="https://github.com/Sofiya18/intelligent-qa-engineering"><img src="assets/intelligent-qa-engineering.svg" width="48%" alt="Applied AI Quality Labs"></a> <a href="https://github.com/Sofiya18/playwright-automation-suite"><img src="assets/playwright-automation-suite.svg" width="48%" alt="Browser Automation"></a></p>
-<p align="center"><a href="https://github.com/Sofiya18/enterprise-test-automation"><img src="assets/enterprise-test-automation.svg" width="48%" alt="Enterprise Automation"></a> <a href="https://github.com/Sofiya18/rest-api-testing-framework"><img src="assets/rest-api-testing-framework.svg" width="48%" alt="API Contract Testing"></a></p>
-<p align="center"><a href="https://github.com/Sofiya18/cypress-e2e-framework"><img src="assets/cypress-e2e-framework.svg" width="48%" alt="End-to-End Quality"></a> <a href="https://github.com/Sofiya18/it-infrastructure-solutions"><img src="assets/it-infrastructure-solutions.svg" width="48%" alt="Infrastructure Solutions"></a></p>
+<table>
+<tr><td width="50%"><a href="https://github.com/Sofiya18/intelligent-qa-engineering"><img src="assets/intelligent-qa-engineering.svg" width="460" alt="intelligent-qa-engineering"></a></td><td width="50%"><a href="https://github.com/Sofiya18/playwright-automation-suite"><img src="assets/playwright-automation-suite.svg" width="460" alt="playwright-automation-suite"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Sofiya18/enterprise-test-automation"><img src="assets/enterprise-test-automation.svg" width="460" alt="enterprise-test-automation"></a></td><td width="50%"><a href="https://github.com/Sofiya18/rest-api-testing-framework"><img src="assets/rest-api-testing-framework.svg" width="460" alt="rest-api-testing-framework"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Sofiya18/cypress-e2e-framework"><img src="assets/cypress-e2e-framework.svg" width="460" alt="cypress-e2e-framework"></a></td><td width="50%"><a href="https://github.com/Sofiya18/it-infrastructure-solutions"><img src="assets/it-infrastructure-solutions.svg" width="460" alt="it-infrastructure-solutions"></a></td></tr>
+</table>
 
 Independent portfolio demonstrations developed with AI assistance; execution status is documented in each repository where available.
 
