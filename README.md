@@ -1,4 +1,10 @@
-<p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — Software Development Engineer in Test" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — Certified Artificial Intelligence Engineer" width="100%"></p>
+
+## Artificial intelligence & engineering
+
+**Certified Artificial Intelligence Engineer (CAIE™)** — United States Artificial Intelligence Institute (USAII), earned January 2024.
+
+AI/ML training includes machine learning implementations, deep learning workflows, computer vision, GAN architecture, advanced AI tools and business applications. My engineering focus connects AI-assisted automation with software quality, evaluation and reliable delivery.
 
 ## Professional overview
 
@@ -24,9 +30,9 @@ I specialize in software quality engineering, automated testing and API validati
 - Integrate automated quality checks into delivery workflows.
 - Communicate defects and technical risks with actionable evidence.
 
-## Emerging focus
+## AI engineering development
 
-Exploring generative AI and AI-assisted quality engineering to improve test design, technical analysis and engineering productivity.
+Developing practical capabilities in generative AI, LLM evaluation, retrieval-augmented generation and agentic workflows. These are portfolio development areas, not claims of completed production implementations.
 
 ---
 
