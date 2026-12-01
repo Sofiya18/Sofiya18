@@ -1,4 +1,26 @@
-<p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — Certified Artificial Intelligence Engineer" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — AI Engineering and Intelligent Automation" width="100%"></p>
+
+## Artificial intelligence & engineering
+
+**Certified Artificial Intelligence Engineer (CAIE™)** — United States Artificial Intelligence Institute (USAII), earned January 2024.
+
+AI/ML training includes machine learning implementations, deep learning workflows, computer vision, GAN architecture, advanced AI tools and business applications. My engineering focus connects AI-assisted automation with software quality, evaluation and reliable delivery.
+
+## Engineering focus
+
+Combining software quality engineering and automation experience with artificial intelligence training to build reliable intelligent systems. My focus is on evaluating AI outputs, designing maintainable automation and validating software behavior.
+
+## AI portfolio roadmap
+
+| Development area | Engineering objective |
+| --- | --- |
+| Agentic AI | Tool-enabled workflows with controlled execution |
+| Retrieval-augmented generation (RAG) | Grounded answers and retrieval evaluation |
+| LLM evaluation | Accuracy, groundedness, safety and regression checks |
+| Generative AI | Structured test generation and human review |
+| AI operations | Repeatable evaluation, observability and CI/CD |
+
+These are planned development areas, not completed production implementations.
 
 ## Selected portfolio projects
 
@@ -13,16 +35,6 @@
 
 Independent demonstrations developed with AI assistance; execution not yet verified.
 
-## Artificial intelligence & engineering
-
-**Certified Artificial Intelligence Engineer (CAIE™)** — United States Artificial Intelligence Institute (USAII), earned January 2024.
-
-AI/ML training includes machine learning implementations, deep learning workflows, computer vision, GAN architecture, advanced AI tools and business applications. My engineering focus connects AI-assisted automation with software quality, evaluation and reliable delivery.
-
-## Professional overview
-
-I specialize in software quality engineering, automated testing and API validation, with a focus on maintainable test frameworks and reliable software delivery. My approach combines analytical problem-solving, automation and continuous improvement across the software development lifecycle.
-
 ## Technical expertise
 
 | Discipline | Technologies & practices |
@@ -36,17 +48,6 @@ I specialize in software quality engineering, automated testing and API validati
 | **Web technologies** | HTML · CSS · JavaScript |
 | **Systems & infrastructure** | Linux · Ubuntu · Networking · Hardware troubleshooting |
 
-## Engineering approach
-
-- Design maintainable automation with clear separation of concerns.
-- Validate critical user journeys and service integrations.
-- Integrate automated quality checks into delivery workflows.
-- Communicate defects and technical risks with actionable evidence.
-
-## AI engineering development
-
-Developing practical capabilities in generative AI, LLM evaluation, retrieval-augmented generation and agentic workflows. These are portfolio development areas, not claims of completed production implementations.
-
 ---
 
-<p align="center"><strong>Precision in testing. Purpose in technology.</strong></p>
+<p align="center"><strong>Intelligence by design. Quality by engineering.</strong></p>
