@@ -1,53 +1,43 @@
-<p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — AI Engineering and Intelligent Automation" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — AI Quality and Automation Engineering" width="100%"></p>
 
-## Artificial intelligence & engineering
+<p align="center"><strong>Certified Artificial Intelligence Engineer (CAIE™) · SDET · Software Quality Engineering</strong></p>
+<p align="center">Chicago metropolitan area | Open to AI quality, SDET and automation engineering opportunities</p>
 
-**Certified Artificial Intelligence Engineer (CAIE™)** — United States Artificial Intelligence Institute (USAII), earned January 2024.
+## Professional focus
 
-AI/ML training includes machine learning implementations, deep learning workflows, computer vision, GAN architecture, advanced AI tools and business applications. My engineering focus connects AI-assisted automation with software quality, evaluation and reliable delivery.
+Software quality engineering and test automation experience combined with formal AI engineering training. Focused on reliable software delivery, maintainable automation frameworks, API validation and the quality of AI-enabled applications.
 
-## Engineering focus
+## Selected engineering work
 
-Combining software quality engineering and automation experience with artificial intelligence training to build reliable intelligent systems. My focus is on evaluating AI outputs, designing maintainable automation and validating software behavior.
-
-## AI portfolio roadmap
-
-| Development area | Engineering objective |
+| Project | Engineering focus |
 | --- | --- |
-| Agentic AI | Tool-enabled workflows with controlled execution |
-| Retrieval-augmented generation (RAG) | Grounded answers and retrieval evaluation |
-| LLM evaluation | Accuracy, groundedness, safety and regression checks |
-| Generative AI | Structured test generation and human review |
-| AI operations | Repeatable evaluation, observability and CI/CD |
+| [Intelligent QA Engineering](https://github.com/Sofiya18/intelligent-qa-engineering) | AI-assisted test design and structured output validation |
+| [Playwright Automation Suite](https://github.com/Sofiya18/playwright-automation-suite) | TypeScript · Browser automation |
+| [Enterprise Test Automation](https://github.com/Sofiya18/enterprise-test-automation) | Java · Selenium · Cucumber · CI |
+| [REST API Testing](https://github.com/Sofiya18/rest-api-testing-framework) | HTTP contracts · Response validation |
+| [Cypress E2E](https://github.com/Sofiya18/cypress-e2e-framework) | JavaScript · End-to-end testing |
+| [IT Infrastructure](https://github.com/Sofiya18/it-infrastructure-solutions) | Troubleshooting runbooks |
 
-These are planned development areas, not completed production implementations.
-
-## Selected portfolio projects
-
-| Project | Focus |
-| --- | --- |
-| [Enterprise test automation](https://github.com/Sofiya18/enterprise-test-automation) | Java · Selenium · Cucumber |
-| [Browser automation](https://github.com/Sofiya18/playwright-automation-suite) | TypeScript · Playwright |
-| [API contract testing](https://github.com/Sofiya18/rest-api-testing-framework) | JavaScript · REST |
-| [End-to-end quality](https://github.com/Sofiya18/cypress-e2e-framework) | Cypress · JavaScript |
-| [AI-assisted test design](https://github.com/Sofiya18/intelligent-qa-engineering) | Structured output validation |
-| [Infrastructure solutions](https://github.com/Sofiya18/it-infrastructure-solutions) | Technical runbooks |
-
-Independent demonstrations developed with AI assistance; execution not yet verified.
+Independent portfolio demonstrations developed with AI assistance; execution status is documented in each repository where available.
 
 ## Technical expertise
 
-| Discipline | Technologies & practices |
-| :--- | :--- |
-| **Programming** | Java · TypeScript · JavaScript |
-| **Test automation** | Selenium WebDriver · Playwright · Cypress · Cucumber |
-| **API quality** | REST API testing · Response validation · Integration testing |
-| **Framework design** | Page Object Model · BDD · Reusable test components |
-| **Quality strategy** | Regression · Smoke · Functional · End-to-end testing |
-| **Continuous delivery** | Jenkins · Git · GitHub · CI/CD |
-| **Web technologies** | HTML · CSS · JavaScript |
-| **Systems & infrastructure** | Linux · Ubuntu · Networking · Hardware troubleshooting |
+| Domain | Skills |
+| --- | --- |
+| Software engineering | Java · TypeScript · JavaScript · HTML · CSS |
+| Quality engineering | Selenium · Playwright · Cypress · Cucumber · BDD · Page Object Model |
+| API testing | REST · Integration testing · Contract validation |
+| Delivery | Jenkins · Git · GitHub · CI/CD |
+| Infrastructure | Linux · Ubuntu · Networking · Troubleshooting |
+
+## Artificial intelligence
+
+**Certified Artificial Intelligence Engineer (CAIE™)** — USAII, January 2024.
+
+Training covers machine learning, deep learning, computer vision, GANs and AI business applications.
+
+**Current development focus:** Python and Pytest, LLM evaluation, retrieval-augmented generation, agentic workflows, AI security testing, Docker and cloud-based evaluation pipelines. These are development priorities rather than claims of production expertise.
 
 ---
 
-<p align="center"><strong>Intelligence by design. Quality by engineering.</strong></p>
+<p align="center"><strong>Intelligence by design. Reliability by engineering.</strong></p>
