@@ -3,20 +3,17 @@
 <p align="center"><strong>Certified Artificial Intelligence Engineer (CAIE™) · SDET · Software Quality Engineering</strong></p>
 <p align="center">Chicago metropolitan area | Open to AI quality, SDET and automation engineering opportunities</p>
 
+<p align="center"><a href="https://sofiya18.github.io">Explore my portfolio website ↗</a></p>
+
 ## Professional focus
 
 Software quality engineering and test automation experience combined with formal AI engineering training. Focused on reliable software delivery, maintainable automation frameworks, API validation and the quality of AI-enabled applications.
 
 ## Selected engineering work
 
-| Project | Engineering focus |
-| --- | --- |
-| [Intelligent QA Engineering](https://github.com/Sofiya18/intelligent-qa-engineering) | AI-assisted test design and structured output validation |
-| [Playwright Automation Suite](https://github.com/Sofiya18/playwright-automation-suite) | TypeScript · Browser automation |
-| [Enterprise Test Automation](https://github.com/Sofiya18/enterprise-test-automation) | Java · Selenium · Cucumber · CI |
-| [REST API Testing](https://github.com/Sofiya18/rest-api-testing-framework) | HTTP contracts · Response validation |
-| [Cypress E2E](https://github.com/Sofiya18/cypress-e2e-framework) | JavaScript · End-to-end testing |
-| [IT Infrastructure](https://github.com/Sofiya18/it-infrastructure-solutions) | Troubleshooting runbooks |
+<p align="center"><a href="https://github.com/Sofiya18/intelligent-qa-engineering"><img src="assets/intelligent-qa-engineering.svg" width="48%" alt="Applied AI Quality Labs"></a> <a href="https://github.com/Sofiya18/playwright-automation-suite"><img src="assets/playwright-automation-suite.svg" width="48%" alt="Browser Automation"></a></p>
+<p align="center"><a href="https://github.com/Sofiya18/enterprise-test-automation"><img src="assets/enterprise-test-automation.svg" width="48%" alt="Enterprise Automation"></a> <a href="https://github.com/Sofiya18/rest-api-testing-framework"><img src="assets/rest-api-testing-framework.svg" width="48%" alt="API Contract Testing"></a></p>
+<p align="center"><a href="https://github.com/Sofiya18/cypress-e2e-framework"><img src="assets/cypress-e2e-framework.svg" width="48%" alt="End-to-End Quality"></a> <a href="https://github.com/Sofiya18/it-infrastructure-solutions"><img src="assets/it-infrastructure-solutions.svg" width="48%" alt="Infrastructure Solutions"></a></p>
 
 Independent portfolio demonstrations developed with AI assistance; execution status is documented in each repository where available.
 
