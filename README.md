@@ -1,5 +1,18 @@
 <p align="center"><img src="assets/banner.svg" alt="Sofia Mammadova — Certified Artificial Intelligence Engineer" width="100%"></p>
 
+## Selected portfolio projects
+
+| Project | Focus |
+| --- | --- |
+| [Enterprise test automation](https://github.com/Sofiya18/enterprise-test-automation) | Java · Selenium · Cucumber |
+| [Browser automation](https://github.com/Sofiya18/playwright-automation-suite) | TypeScript · Playwright |
+| [API contract testing](https://github.com/Sofiya18/rest-api-testing-framework) | JavaScript · REST |
+| [End-to-end quality](https://github.com/Sofiya18/cypress-e2e-framework) | Cypress · JavaScript |
+| [AI-assisted test design](https://github.com/Sofiya18/intelligent-qa-engineering) | Structured output validation |
+| [Infrastructure solutions](https://github.com/Sofiya18/it-infrastructure-solutions) | Technical runbooks |
+
+Independent demonstrations developed with AI assistance; execution not yet verified.
+
 ## Artificial intelligence & engineering
 
 **Certified Artificial Intelligence Engineer (CAIE™)** — United States Artificial Intelligence Institute (USAII), earned January 2024.
@@ -37,16 +50,3 @@ Developing practical capabilities in generative AI, LLM evaluation, retrieval-au
 ---
 
 <p align="center"><strong>Precision in testing. Purpose in technology.</strong></p>
-
-## Selected portfolio projects
-
-| Project | Focus |
-| --- | --- |
-| [Enterprise test automation](https://github.com/Sofiya18/enterprise-test-automation) | Java · Selenium · Cucumber |
-| [Browser automation](https://github.com/Sofiya18/playwright-automation-suite) | TypeScript · Playwright |
-| [API contract testing](https://github.com/Sofiya18/rest-api-testing-framework) | JavaScript · REST |
-| [End-to-end quality](https://github.com/Sofiya18/cypress-e2e-framework) | Cypress · JavaScript |
-| [AI-assisted test design](https://github.com/Sofiya18/intelligent-qa-engineering) | Structured output validation |
-| [Infrastructure solutions](https://github.com/Sofiya18/it-infrastructure-solutions) | Technical runbooks |
-
-Independent demonstrations developed with AI assistance; execution not yet verified.
